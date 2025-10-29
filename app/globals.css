@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-bg text-text-light;
+}
+
+* {
+  @apply transition-all duration-[250ms];
+}
+
+*:where(:focus-visible) {
+  @apply outline-2 outline-offset-2 outline-primary;
+}
